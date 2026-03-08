@@ -1,0 +1,16 @@
+package com.example.project1.dto;
+
+
+import lombok.*;
+
+@NoArgsConstructor
+@AllArgsConstructor
+@Getter
+@Setter
+public class EmployeeDto {
+
+    private Long id;
+    private String firstName;
+    private String lastName;
+    private String email;
+}
